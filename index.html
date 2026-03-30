@@ -284,7 +284,17 @@
             background: var(--white);
             flex-direction: column;
             align-items: center;
-            justify-content: center;
+            
+            /* THE FIX: Changed from center to flex-start */
+            justify-content: flex-start;
+            
+            /* THE FIX: Add padding to account for the navbar and allow safe scrolling */
+            padding-top: 130px; 
+            padding-bottom: 40px;
+            
+            /* THE FIX: Allow scrolling on shorter mobile screens */
+            overflow-y: auto;
+            
             gap: 40px;
             opacity: 0;
             transition: opacity var(--transition);
